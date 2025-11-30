@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Prime Town • Control Panel</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- شاشة تسجيل الدخول -->
+<div id="loginBox" class="login-container glass-card">
+  <img src="images/logo.png" class="logo">
+  <h2>تسجيل الدخول</h2>
+  <input id="user" placeholder="اسم المستخدم">
+  <input id="pass" type="password" placeholder="كلمة المرور">
+  <button class="btn main" onclick="login()">دخول</button>
+  <p id="msg" class="error"></p>
+</div>
+
+<!-- لوحة التحكم (مخفية حتى تسجيل الدخول) -->
+<div id="panelBox" style="display:none;">
+
+<header class="topbar">
+  <div class="left">
+    <img src="images/logo.png" class="brand">
+    <h2>Prime Town</h2>
+  </div>
+  <div class="right">
+    <span id="welcome"></span>
+    <button class="btn danger" onclick="logout()">خروج</button>
+  </div>
+</header>
+
+<section class="container">
+
+  <div class="stats">
+    <div class="stat">
+      <h3 id="queueCount">0</h3>
+      <span>المنتظرين</span>
+    </div>
+    <div class="stat">
+      <h3 id="lastUpdate">—</h3>
+      <span>آخر تحديث</span>
+    </div>
+    <div class="stat">
+      <h3>ONLINE</h3>
+      <span>Bot Status</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>قائمة المنتظرين</h3>
+    <div id="players" class="players-grid"></div>
+  </div>
+
+  <div class="card">
+    <h3>ميزات مستقبلية</h3>
+    <div class="future">
+      <span>⚙ إعدادات</span>
+      <span>📊 تقارير</span>
+      <span>🧑‍💻 حسابات</span>
+      <span>🛡 حماية</span>
+      <span>📜 سجلات</span>
+    </div>
+  </div>
+
+</section>
+
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

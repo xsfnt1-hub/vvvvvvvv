@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+*{box-sizing:border-box}
+body{
+margin:0;font-family:'Poppins',sans-serif;
+background:linear-gradient(120deg,#03142a,#0b4fad);
+color:#fff;
+min-height:100vh;
+}
+.auth{display:flex;align-items:center;justify-content:center}
+
+.logo{width:90px;margin-bottom:10px}
+
+.glass-card{
+background:rgba(5,20,45,.65);
+backdrop-filter:blur(12px);
+border-radius:18px;
+box-shadow:0 10px 40px rgba(0,0,0,.35);
+}
+.login-card{
+width:340px;padding:25px;text-align:center
+}
+.login-card input{
+width:92%;padding:12px;border-radius:10px;
+border:0;margin:8px 0;background:#0d2b52;color:#fff
+}
+.btn{
+border:0;border-radius:10px;padding:10px 16px;
+cursor:pointer;color:#fff;font-weight:600
+}
+.btn.main{background:#0080ff;width:96%}
+.btn.danger{background:#c0392b}
+.error{color:#ffb3b3;display:block;margin-top:8px}
+
+.topbar{
+display:flex;justify-content:space-between;align-items:center;
+padding:12px 20px;background:#031d38
+}
+.brand{width:42px;margin-left:10px}
+.left{display:flex;align-items:center}
+.container{padding:20px;max-width:1200px;margin:auto}
+
+.stats{
+display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:15px
+}
+.stat{
+background:#041c3b;border-radius:16px;padding:15px;text-align:center
+}
+.stat h3{margin:0;font-size:26px}
+.stat span{opacity:.7}
+
+.card{
+background:#041c3b;border-radius:16px;padding:15px;margin-top:15px
+}
+.players-grid{
+display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+gap:12px;margin-top:10px
+}
+.player{
+display:flex;align-items:center;background:#06244d;padding:10px;
+border-radius:14px
+}
+.player img{
+width:48px;height:48px;border-radius:50%;margin-left:10px
+}
+.player b{flex:1}
+.player span{opacity:.8;margin-left:6px}
+.player .btn{padding:6px 10px;margin-right:6px;background:#0080ff}
+.player .btn.k{background:#c0392b}
+
+.future{display:flex;flex-wrap:wrap;gap:10px}
+.future span{
+background:#06244d;border-radius:12px;padding:10px 14px;
+}
